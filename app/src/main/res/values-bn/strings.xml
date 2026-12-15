@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YouTube</string>
+
+    <string name="accessibility_service_label">চাইল্ড গার্ড অ্যাপ ব্লকার</string>
+    <string name="accessibility_service_description">প্যারেন্টাল কন্ট্রোলের জন্য অ্যাপ ব্লকিং, দৈনিক টাইম লিমিট ও স্লিপ শিডিউল পরিচালনা করে।</string>
+    <string name="device_admin_label">চাইল্ড গার্ড প্রটেকশন</string>
+    <string name="device_admin_description">অনুমতি ছাড়া অ্যাপ আনইনস্টল প্রতিরোধ করে এবং প্যারেন্টকে রিমোট লকের সুবিধা দেয়।</string>
+    <string name="device_admin_enabled_msg">ডিভাইস প্রটেকশন চালু হয়েছে</string>
+    <string name="device_admin_disable_warning">সতর্কতা: এটি বন্ধ করলে প্যারেন্টের কাছে সাথে সাথে অ্যালার্ট চলে যাবে!</string>
+
+    <string name="notification_channel_name">সুরক্ষা সার্ভিস</string>
+    <string name="notification_channel_desc">ব্যাকগ্রাউন্ডে প্যারেন্টাল কন্ট্রোল ও রিমোট লক সচল রাখে</string>
+    <string name="foreground_service_text">প্যারেন্টাল প্রটেকশন সক্রিয় আছে</string>
+
+    <string name="onboard_title_1">স্মার্ট অ্যাপ ব্লকিং</string>
+    <string name="onboard_desc_1">প্যারেন্টের সেট করা তালিকা অনুযায়ী অপ্রয়োজনীয় অ্যাপগুলো নিরাপদভাবে ব্লক রাখে।</string>
+    <string name="onboard_title_2">সুস্থ স্ক্রিন টাইম লিমিট</string>
+    <string name="onboard_desc_2">পড়াশোনা ও খেলার ভারসাম্য রাখতে প্রতিদিনের সময়সীমা নিয়ন্ত্রণ করে।</string>
+    <string name="onboard_title_3">ঘুম ও স্কুলের শিডিউল</string>
+    <string name="onboard_desc_3">রাতে বা স্কুলের সময়ে স্বয়ংক্রিয়ভাবে সব বিনোদন অ্যাপ লক থাকে।</string>
+    <string name="onboard_title_4">প্যারেন্টের সাথে যুক্ত</string>
+    <string name="onboard_desc_4">সহজ ৬-ডিজিট কোডের মাধ্যমে নিরাপদভাবে প্যারেন্ট অ্যাপের সাথে যুক্ত হন।</string>
+    <string name="btn_next">পরবর্তী</string>
+    <string name="btn_skip">এড়িয়ে যান</string>
+    <string name="btn_get_started">শুরু করুন</string>
+
+    <string name="perm_header_title">প্রয়োজনীয় পারমিশনসমূহ</string>
+    <string name="perm_header_subtitle">সুরক্ষা চালু করতে নিচের ৪টি পারমিশন অনুমোদন করুন</string>
+    <string name="perm_acc_title">অ্যাক্সেসিবিলিটি সার্ভিস</string>
+    <string name="perm_acc_desc">ব্লক করা অ্যাপ শনাক্ত করে বন্ধ করার জন্য প্রয়োজন</string>
+    <string name="perm_usage_title">ইউজেজ অ্যাক্সেস</string>
+    <string name="perm_usage_desc">প্রতিদিনের স্ক্রিন টাইম ও ব্যবহারের রিপোর্ট তৈরি করে</string>
+    <string name="perm_admin_title">ডিভাইস অ্যাডমিন</string>
+    <string name="perm_admin_desc">আনইনস্টল রোধ করে এবং রিমোট লক চালু রাখে</string>
+    <string name="perm_notif_title">নোটিফিকেশন</string>
+    <string name="perm_notif_desc">ব্যাকগ্রাউন্ড সুরক্ষা সবসময় চালু রাখতে সাহায্য করে</string>
+    <string name="perm_accessibility_hint">তালিকা থেকে \"চাইল্ড গার্ড অ্যাপ ব্লকার\" চালু করুন</string>
+    <string name="perm_already_granted">পারমিশন ইতোমধ্যে দেওয়া হয়েছে</string>
+    <string name="btn_continue">এগিয়ে যান</string>
+
+    <string name="link_title">প্যারেন্টের সাথে লিংক</string>
+    <string name="link_subtitle">প্যারেন্ট অ্যাপে দেখানো ৬-ডিজিট কোডটি এখানে লিখুন</string>
+    <string name="link_code_hint">৬-ডিজিট লিংক কোড</string>
+    <string name="btn_link_with_parent">প্যারেন্টের সাথে লিংক করুন</string>
+    <string name="error_invalid_code_format">সঠিক ৬-ডিজিট কোড দিন</string>
+    <string name="error_auth_failed">সংযোগ ব্যর্থ হয়েছে। ইন্টারনেট চেক করুন।</string>
+    <string name="msg_link_success">ডিভাইস সফলভাবে লিংক হয়েছে!</string>
+
+    <string name="dashboard_title">YouTube</string>
+    <string name="status_protected_badge">সুরক্ষিত ✅</string>
+    <string name="status_unprotected_badge">সতর্কতা ⚠️</string>
+    <string name="card_protection_status">সুরক্ষা অবস্থা</string>
+    <string name="card_screen_time">আজকের স্ক্রিন টাইম</string>
+    <string name="card_blocked_apps">ব্লক করা অ্যাপ</string>
+    <string name="card_next_lock">পরবর্তী লক সময়</string>
+    <string name="status_on">চালু</string>
+    <string name="status_off">বন্ধ</string>
+    <string name="status_not_set">সেট করা নেই</string>
+    <string name="label_last_sync">সর্বশেষ সিঙ্ক: %1$s</string>
+    <string name="just_now">এইমাত্র</string>
+    <string name="menu_settings">সেটিংস</string>
+    <string name="menu_about">সম্পর্কে</string>
+    <string name="about_message">চাইল্ড গার্ড প্যারেন্টাল কন্ট্রোল\nভার্সন ২.০ প্রো\n\nডিভাইস আইডি: %1$s\nপ্যারেন্ট অ্যাপ দ্বারা সুরক্ষিত।</string>
+
+    <string name="block_title_app">এই অ্যাপটি ব্লক করা হয়েছে</string>
+    <string name="block_desc_app_generic">প্যারেন্টাল কন্ট্রোল দ্বারা এই অ্যাপ ব্যবহার সীমিত করা হয়েছে।</string>
+    <string name="block_desc_app_named">%1$s অ্যাপটি প্যারেন্ট দ্বারা ব্লক করা হয়েছে।</string>
+    <string name="block_title_sleep">স্ক্রিন টাইম শিডিউল চালু আছে</string>
+    <string name="block_desc_sleep">এখন ঘুমানো বা পড়ার সময়। অনুগ্রহ করে পরে চেষ্টা করুন।</string>
+    <string name="block_title_limit">আজকের সময়সীমা শেষ হয়েছে</string>
+    <string name="block_desc_limit">আপনার প্রতিদিনের স্ক্রিন টাইম লিমিট পূর্ণ হয়েছে।</string>
+    <string name="block_title_app_limit">অ্যাপের সময়সীমা শেষ হয়েছে</string>
+    <string name="block_desc_app_limit">%1$s-এর আজকের নির্ধারিত সময় শেষ।</string>
+    <string name="block_title_tamper">সুরক্ষিত সেটিংস</string>
+    <string name="block_desc_tamper">সেটিংস বা প্লে স্টোর খুলতে প্যারেন্টের PIN দিন।</string>
+    <string name="pin_prompt">প্যারেন্টের PIN দিন</string>
+    <string name="pin_error_wrong">ভুল PIN! আবার চেষ্টা করুন</string>
+    <string name="msg_pin_bypass_granted">৫ মিনিটের জন্য আনলক করা হয়েছে</string>
+    <string name="btn_request_time">+১৫ মিনিট সময় চান</string>
+    <string name="msg_request_sent">প্যারেন্টের কাছে অনুরোধ পাঠানো হয়েছে!</string>
+
+    <string name="btn_sos">🚨 জরুরি SOS সাহায্য</string>
+    <string name="msg_sos_sent">প্যারেন্টের কাছে SOS ও লোকেশন পাঠানো হয়েছে!</string>
+    <string name="perm_location_rationale">নিরাপত্তা ও SOS লোকেশনের জন্য Location পারমিশন দিন।</string>
+</resources>
