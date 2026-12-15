@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "251279714263",
+    "firebase_url": "https://ticket-app-3d215-default-rtdb.firebaseio.com",
+    "project_id": "ticket-app-3d215",
+    "storage_bucket": "ticket-app-3d215.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251279714263:android:72d298167c7b1f9ab8cd92",
+        "android_client_info": {
+          "package_name": "com.example.childapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "251279714263-3af03dt3sirg7pv5n5mljol4jn5v2440.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3cHrNmmmiTtCLKKAoVyFuQ7nh5PaIfgE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "251279714263-3af03dt3sirg7pv5n5mljol4jn5v2440.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
