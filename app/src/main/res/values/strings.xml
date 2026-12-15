@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YouTube</string>
+
+    <string name="accessibility_service_label">Child Guard App Blocker</string>
+    <string name="accessibility_service_description">Monitors active apps to enforce parental blocklists, daily screen limits, and bedtime schedules. / প্যারেন্টাল কন্ট্রোলের জন্য অ্যাপ ব্লকিং ও স্ক্রিন টাইম পরিচালনা করে।</string>
+    <string name="device_admin_label">Child Guard Protection</string>
+    <string name="device_admin_description">Prevents unauthorized uninstallation and allows parents to remotely lock this device. / অনুমতি ছাড়া অ্যাপ আনইনস্টল রোধ করে এবং রিমোট লক সক্রিয় রাখে।</string>
+    <string name="device_admin_enabled_msg">Device protection enabled / ডিভাইস প্রটেকশন চালু হয়েছে</string>
+    <string name="device_admin_disable_warning">Warning: Disabling protection will immediately notify your parent! / সতর্কতা: এটি বন্ধ করলে প্যারেন্টের কাছে অ্যালার্ট যাবে!</string>
+
+    <string name="notification_channel_name">Child Protection Service</string>
+    <string name="notification_channel_desc">Keeps parental controls and remote lock active</string>
+    <string name="foreground_service_text">Parental protection is active / প্যারেন্টাল প্রটেকশন চালু আছে</string>
+
+    <string name="onboard_title_1">Smart App Blocking</string>
+    <string name="onboard_desc_1">Keep distractions away by blocking restricted apps managed safely by parents.</string>
+    <string name="onboard_title_2">Healthy Screen Limits</string>
+    <string name="onboard_desc_2">Balance study and play with automatic daily screen time limits.</string>
+    <string name="onboard_title_3">Bedtime &amp; School Schedule</string>
+    <string name="onboard_desc_3">Automatically lock non-essential apps during sleep hours or school time.</string>
+    <string name="onboard_title_4">Connected With Parents</string>
+    <string name="onboard_desc_4">Simple 6-digit pairing links this phone securely with the parent app.</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_skip">Skip</string>
+    <string name="btn_get_started">Get Started</string>
+
+    <string name="perm_header_title">Required Permissions</string>
+    <string name="perm_header_subtitle">Grant all 4 permissions below to activate protection / সুরক্ষা চালু করতে ৪টি পারমিশন দিন</string>
+    <string name="perm_acc_title">Accessibility Service</string>
+    <string name="perm_acc_desc">Required to detect and block restricted apps</string>
+    <string name="perm_usage_title">Usage Access</string>
+    <string name="perm_usage_desc">Tracks daily screen time and usage reports</string>
+    <string name="perm_admin_title">Device Admin</string>
+    <string name="perm_admin_desc">Prevents uninstall and enables remote lock</string>
+    <string name="perm_notif_title">Notifications</string>
+    <string name="perm_notif_desc">Keeps protection running in background</string>
+    <string name="perm_accessibility_hint">Find \"Child Guard App Blocker\" and turn it ON</string>
+    <string name="perm_already_granted">Permission already granted</string>
+    <string name="btn_continue">Continue</string>
+
+    <string name="link_title">Link With Parent</string>
+    <string name="link_subtitle">Enter the 6-digit code shown on the Parent App / প্যারেন্ট অ্যাপের ৬-ডিজিট কোড দিন</string>
+    <string name="link_code_hint">6-Digit Link Code</string>
+    <string name="btn_link_with_parent">Link with Parent</string>
+    <string name="error_invalid_code_format">Please enter a valid 6-digit code</string>
+    <string name="error_auth_failed">Authentication failed. Check internet connection.</string>
+    <string name="msg_link_success">Device linked successfully!</string>
+
+    <string name="dashboard_title">YouTube</string>
+    <string name="status_protected_badge">Protected ✅</string>
+    <string name="status_unprotected_badge">Action Needed ⚠️</string>
+    <string name="card_protection_status">Protection Status</string>
+    <string name="card_screen_time">Today\'s Screen Time</string>
+    <string name="card_blocked_apps">Blocked Apps</string>
+    <string name="card_next_lock">Next Lock Time</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+    <string name="status_not_set">Not Set</string>
+    <string name="label_last_sync">Last Sync: %1$s</string>
+    <string name="just_now">Just now</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_about">About</string>
+    <string name="about_message">Child Guard Parental Control\nVersion 2.0 Pro\n\nDevice ID: %1$s\nProtected by Parent App.</string>
+
+    <string name="block_title_app">এই অ্যাপটি ব্লক করা হয়েছে</string>
+    <string name="block_desc_app_generic">প্যারেন্টাল কন্ট্রোল দ্বারা এই অ্যাপ ব্যবহার সীমিত করা হয়েছে।</string>
+    <string name="block_desc_app_named">%1$s অ্যাপটি প্যারেন্ট দ্বারা ব্লক করা হয়েছে।</string>
+    <string name="block_title_sleep">স্ক্রিন টাইম শিডিউল চালু আছে</string>
+    <string name="block_desc_sleep">এখন ঘুমানো বা পড়ার সময়। অনুগ্রহ করে পরে চেষ্টা করুন।</string>
+    <string name="block_title_limit">আজকের সময়সীমা শেষ হয়েছে</string>
+    <string name="block_desc_limit">আপনার প্রতিদিনের স্ক্রিন টাইম লিমিট পূর্ণ হয়েছে।</string>
+    <string name="block_title_app_limit">অ্যাপের সময়সীমা শেষ হয়েছে</string>
+    <string name="block_desc_app_limit">%1$s-এর আজকের নির্ধারিত সময় শেষ।</string>
+    <string name="block_title_tamper">সুরক্ষিত সেটিংস</string>
+    <string name="block_desc_tamper">সেটিংস বা প্লে স্টোর খুলতে প্যারেন্টের PIN দিন।</string>
+    <string name="pin_prompt">প্যারেন্টের PIN দিন</string>
+    <string name="pin_error_wrong">ভুল PIN! আবার চেষ্টা করুন</string>
+    <string name="msg_pin_bypass_granted">৫ মিনিটের জন্য আনলক করা হয়েছে</string>
+    <string name="btn_request_time">Request +15 Min / +১৫ মিনিট চান</string>
+    <string name="msg_request_sent">প্যারেন্টের কাছে অনুরোধ পাঠানো হয়েছে!</string>
+
+    <string name="btn_sos">🚨 SOS EMERGENCY</string>
+    <string name="msg_sos_sent">SOS Alert &amp; Location sent to parent!</string>
+    <string name="perm_location_rationale">Allow location so parents can see your safety &amp; SOS location.</string>
+</resources>
